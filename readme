@@ -72,7 +72,7 @@ PowerShell, one window per service. Replace E and D with your real tokens.
 2. Django:
 
        cd "attendance admin\dashboard"
-       $env:ATTENDANCE_API_TOKEN="D"; $env:EMBED_URL="https://face-recognition-embedder.onrender.com"; $env:EMBED_API_TOKEN="E"
+       $env:ATTENDANCE_API_TOKEN="D"; $env:EMBED_URL="http://127.0.0.1:8000"; $env:EMBED_API_TOKEN="E"
        python manage.py runserver 0.0.0.0:8001
 
 3. Check Django's API:
@@ -83,9 +83,9 @@ PowerShell, one window per service. Replace E and D with your real tokens.
 4. Matcher (recognition repo):
 
        cd face-recognition-attendance\matcher_service
-       $env:CAMERA_SOURCE= "http://10.251.195.179:8080"; $env:CAMERA_ID="door-1"
-       $env:EMBED_URL="https://face-recognition-embedder.onrender.com"; $env:EMBED_API_TOKEN="E"
-       $env:DJANGO_URL="https://33wj9spz-8001.inc1.devtunnels.ms/"; $env:DJANGO_API_TOKEN="D"
+       $env:CAMERA_SOURCE= "0"; $env:CAMERA_ID="door-1"
+       $env:EMBED_URL="http://127.0.0.1:8000"; $env:EMBED_API_TOKEN="E"
+       $env:DJANGO_URL="http://127.0.0.1:8001"; $env:DJANGO_API_TOKEN="D"
        python -m app
 
 Open http://127.0.0.1:8001 and sign in. The Django admin is at /admin/.

@@ -1,0 +1,17 @@
+# Build context is the repo root; only dashboard/ and bin/contracts/ are used.
+.git
+.gitignore
+.venv
+**/.venv
+recognition/
+models/
+tests/
+
+# Never bake secrets or local data into the image
+**/.env
+**/*.sqlite3
+dashboard/staticfiles/
+
+__pycache__/
+**/__pycache__/
+*.pyc
